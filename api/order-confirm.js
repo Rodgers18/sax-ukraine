@@ -5,6 +5,7 @@ const nodemailer = require('nodemailer');
 const querystring = require('querystring');
 
 const PRODUCTS = {
+  'nebo': {name:'Настя Борщ — Небо (альт-саксофон E♭)', amount:100, pdf:'nebo-noty.pdf', mp3:'nebo-minus.mp3'},
   'fanat': {name:'Alena Omargalieva — Фанат (альт-саксофон E♭)', amount:100, pdf:'fanat-noty.pdf', mp3:'fanat-minus.mp3'},
 
   'zaivoiu': {name:'Alena Omargalieva — Зайвою (альт-саксофон E♭)', amount:100, pdf:'zaivoiu-noty.pdf', mp3:'zaivoiu-minus.mp3'},

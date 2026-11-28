@@ -129,6 +129,11 @@
       "source": "/hay-zelenyy-hay-trumpet",
       "destination": "/hay-zelenyy-hay-trumpet.html",
       "permanent": true
+    },
+    {
+      "source": "/nebo-saxophone",
+      "destination": "/nebo-saxophone.html",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -227,6 +232,10 @@
     {
       "source": "/hay-zelenyy-hay-trumpet.html",
       "destination": "/public/hay-zelenyy-hay-trumpet.html"
+    },
+    {
+      "source": "/nebo-saxophone.html",
+      "destination": "/public/nebo-saxophone.html"
     }
   ],
   "headers": [
