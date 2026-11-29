@@ -2,6 +2,7 @@ const crypto = require('crypto');
 const nodemailer = require('nodemailer');
 
 const PRODUCTS = {
+  'nebo-trumpet': {name:'Настя Борщ — Небо (труба B♭)', amount:100},
   'nebo': {name:'Настя Борщ — Небо (альт-саксофон E♭)', amount:100},
   'fanat': {name:'Alena Omargalieva — Фанат (альт-саксофон E♭)', amount:100},
 

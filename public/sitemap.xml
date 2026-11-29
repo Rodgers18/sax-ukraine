@@ -6,7 +6,7 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://sax-ukraine.vercel.app/noty-dlya-truby.html</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sax-ukraine.vercel.app/noty-dlya-truby.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://sax-ukraine.vercel.app/noty-dlya-saksofona.html</loc>
     <lastmod>2026-11-26</lastmod>
@@ -87,5 +87,6 @@
   <url><loc>https://sax-ukraine.vercel.app/zaivoiu-saxophone.html</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sax-ukraine.vercel.app/zaivoiu-trumpet.html</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sax-ukraine.vercel.app/fanat-saxophone.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sax-ukraine.vercel.app/nebo-saxophone.html</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sax-ukraine.vercel.app/nebo-saxophone.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sax-ukraine.vercel.app/nebo-trumpet.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
