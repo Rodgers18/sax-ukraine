@@ -1,0 +1,12 @@
+SAX UKRAINE — ОНОВЛЕННЯ «БУЗУКІ» ДЛЯ ТРУБИ B♭
+Дата: 30 листопада 2026
+
+Нова сторінка: public/buzuki-trumpet.html
+PDF: private-products/buzuki-trumpet-noty.pdf
+Демо з відео: public/assets/buzuki-trumpet-demo.mp3
+Прев’ю: public/assets/buzuki-trumpet-preview-blur.png
+Мінусовка: ВИКОРИСТОВУЄ існуючий private-products/buzuki-minus.mp3
+Ціна: 100 грн для труби та саксофона. Оплата через Приват24 без змін.
+Каталог: public/noty-dlya-truby.html, public/catalog-data.json
+API: api/order-submit.js, api/order-confirm.js; sitemap.xml.
+Важливо: цей ZIP не розгортається автоматично на Vercel.

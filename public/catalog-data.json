@@ -211,12 +211,23 @@
   {
     "title": "Бузуки",
     "artist": "НАРОДНА МУЗИКА",
-    "price": 50,
+    "price": 100,
     "img": "/assets/buzuki-preview-blur.png",
     "demo": "/assets/buzuki-demo.mp3",
     "url": "/buzuki-saxophone.html",
     "product_id": "buzuki",
     "kind": "sax",
+    "slug": "buzuki"
+  },
+  {
+    "title": "Бузукі",
+    "artist": "НАРОДНА МУЗИКА",
+    "price": 100,
+    "img": "/assets/buzuki-trumpet-preview-blur.png",
+    "demo": "/assets/buzuki-trumpet-demo.mp3",
+    "url": "/buzuki-trumpet.html",
+    "product_id": "buzuki-trumpet",
+    "kind": "trumpet",
     "slug": "buzuki"
   },
   {

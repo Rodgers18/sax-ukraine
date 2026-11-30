@@ -38,7 +38,8 @@ const PRODUCTS = {
   'chervoni-praportsi-trumpet': {name:'DOROFEEVA — Червоні прапорці (труба B♭)', amount:100},
   'prykuti': {name:'Прикуті', amount:100},
   'prykuti-trumpet': {name:'Прикуті (труба B♭)', amount:100},
-  'buzuki': {name:'Бузуки', amount:50},
+  'buzuki': {name:'Бузуки', amount:100},
+  'buzuki-trumpet': {name:'Бузукі (труба B♭)', amount:100},
 };
 
 function esc(s='') { return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
