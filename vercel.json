@@ -134,6 +134,11 @@
       "source": "/nebo-saxophone",
       "destination": "/nebo-saxophone.html",
       "permanent": true
+    },
+    {
+      "source": "/freylik-trumpet",
+      "destination": "/freylik-trumpet.html",
+      "permanent": true
     }
   ],
   "rewrites": [
