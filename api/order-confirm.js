@@ -5,6 +5,8 @@ const nodemailer = require('nodemailer');
 const querystring = require('querystring');
 
 const PRODUCTS = {
+  'sharapanivska-polka': {name:'Шарапанівська полька (альт-саксофон E♭)', amount:100, pdf:'sharapanivska-polka-noty.pdf', mp3:'sharapanivska-polka-minus.mp3'},
+  'sharapanivska-polka-trumpet': {name:'Шарапанівська полька (труба B♭)', amount:100, pdf:'sharapanivska-polka-trumpet-noty.pdf', mp3:'sharapanivska-polka-minus.mp3'},
   'nebo-trumpet': {name:'Настя Борщ — Небо (труба B♭)', amount:100, pdf:'nebo-trumpet-noty.pdf', mp3:'nebo-minus.mp3'},
   'nebo': {name:'Настя Борщ — Небо (альт-саксофон E♭)', amount:100, pdf:'nebo-noty.pdf', mp3:'nebo-minus.mp3'},
   'fanat': {name:'Alena Omargalieva — Фанат (альт-саксофон E♭)', amount:100, pdf:'fanat-noty.pdf', mp3:'fanat-minus.mp3'},
